@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/nachovz/fp_cohort-ix/master/Wireframes/Image%20from%20iOS%20(4).jpg)
