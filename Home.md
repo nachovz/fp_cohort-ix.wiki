@@ -1,1 +1,1 @@
-Welcome to the fp_cohort-ix wiki!
+Welcome to the fp_cohort-ix wiki!![](https://raw.githubusercontent.com/nachovz/fp_cohort-ix/master/Wireframes/Image%20from%20iOS%20(1).jpg)
